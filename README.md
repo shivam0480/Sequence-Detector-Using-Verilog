@@ -38,3 +38,7 @@ Successfully detected the sequence `1011` for various input patterns and verifie
 * Sequential Logic Design
 * Functional Verification
 * Digital System Modeling
+
+
+## Author
+Shivam Yadav
